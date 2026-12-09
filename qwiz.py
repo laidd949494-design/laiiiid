@@ -11,6 +11,7 @@ QUESTIONS = [
      "options": ["Venus", "Mars", "Jupiter", "Mercury"], "answer": 1},
     {"category": "Science", "q": "What gas do plants absorb from the atmosphere?",
      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"], "answer": 2},
+
     {"category": "Geography", "q": "What is the largest ocean on Earth?",
      "options": ["Atlantic", "Indian", "Arctic", "Pacific"], "answer": 3},
     {"category": "Geography", "q": "What is the capital of Japan?",
